@@ -1,0 +1,10 @@
+name = "serialization-lean"
+version = "0.1.0"
+defaultTargets = ["serialization-lean"]
+
+[[lean_lib]]
+name = "Serialization"
+
+[[lean_exe]]
+name = "serialization-lean"
+root = "Main"

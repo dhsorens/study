@@ -1,0 +1,11 @@
+name = "Uint128_hax"
+version = "0.1.0"
+defaultTargets = ["Uint128_hax"]
+
+[[lean_lib]]
+name = "Uint128_hax"
+globs = ["Uint128_hax", "Spec"]
+
+[[require]]
+name = "Hax"
+path = "/Users/dhsorens/devel/fv-tools/hax/hax-lib/proof-libs/lean"

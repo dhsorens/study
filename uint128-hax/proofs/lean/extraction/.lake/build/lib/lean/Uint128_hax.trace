@@ -1,0 +1,33 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["96d2fbf301427f69.olean"],
+  "i": "3e029b7533cfa6ec.ilean",
+  "c": "23f209d68da53861.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/packages/Qq/.lake/build/lib/lean:/Users/dhsorens/devel/fv-tools/hax/hax-lib/proof-libs/lean/.lake/build/lib/lean:/Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/build/lib/lean /Users/dhsorens/.elan/toolchains/leanprover--lean4---v4.29.0-rc1/bin/lean /Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/Uint128_hax.lean -o /Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/build/lib/lean/Uint128_hax.olean -i /Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/build/lib/lean/Uint128_hax.ilean -c /Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/build/ir/Uint128_hax.c --setup /Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/.lake/build/ir/Uint128_hax.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Uint128_hax:deps",
+   [["deps",
+     [["Uint128_hax/Uint128_hax:extraDep",
+       [["@Uint128_hax:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Hax transitive imports (legacy)", "fbcaa96d64157c60"],
+        ["Hax:importAllArts", "909810f9a928ca1f"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.29.0, commit 985f350dcd18fc7814dfa677cac09933f44f3215",
+   "25953b0996e8f9b7"],
+  ["/Users/dhsorens/devel/study/uint128-hax/proofs/lean/extraction/Uint128_hax.lean",
+   "f7239773bb3293c0"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Uint128_hax", "e2e0efb9bbaea4b1"],
+  ["Package.id?: (some Uint128_hax)", "6d9874a90734658b"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "3806c8752b5f16d4"}
